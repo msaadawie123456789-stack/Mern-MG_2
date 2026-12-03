@@ -35,19 +35,6 @@ HTML5 & CSS3| Web Structure and Styling
 - Backend API integration.
 - Database integration.
 
-📂 Project Structure
-
-mern-ecommerce/
-│
-├── frontend/
-│   └── React Application
-│
-├── backend/
-│   └── Node.js & Express Server
-│
-└── README.md
-
-⚙️ Getting Started
 
 1. Clone the Repository
 

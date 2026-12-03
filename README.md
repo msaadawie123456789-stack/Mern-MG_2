@@ -65,5 +65,7 @@ GitHub: "Mahmoud Saadawie" (https://github.com/msaadawie123456789-stack)
 ---
 
 ⭐ Thank you for visiting this project!
+البريد: demo@gmail.com
+كلمة المرور: helloWorld@123
 
 If you find this project interesting, feel free to explore the repository.

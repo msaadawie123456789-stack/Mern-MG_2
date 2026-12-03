@@ -8,6 +8,7 @@ const {seedCart}=require("./Cart")
 const {seedReview}=require("./Review")
 const {seedOrder}=require("./Order")
 const {connectToDB}=require("../database/db")
+const mongoose=require("mongoose")
 
 const seedData=async()=>{
     try {
@@ -24,8 +25,12 @@ const seedData=async()=>{
         await seedOrder()
 
         console.log('Seed completed..');
+        await mongoose.disconnect()
+        process.exit(0)
     } catch (error) {
-        console.log(error);
+        console.log(error)
+        await mongoose.disconnect()
+        process.exit(1)
     }
 }
 

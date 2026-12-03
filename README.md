@@ -42,13 +42,17 @@ git clone YOUR_REPOSITORY_URL
 
 2. Install Frontend Dependencies
 
+
 cd frontend
 npm install
 
+
 3. Install Backend Dependencies
+
 
 cd ../backend
 npm install
+
 
 4. Run the Application
 
@@ -65,7 +69,10 @@ GitHub: "Mahmoud Saadawie" (https://github.com/msaadawie123456789-stack)
 ---
 
 ⭐ Thank you for visiting this project!
-البريد: demo@gmail.com
-كلمة المرور: helloWorld@123
+gmail: 
+demo@gmail.com
+
+password : 
+helloWorld@123
 
 If you find this project interesting, feel free to explore the repository.

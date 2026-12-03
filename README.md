@@ -1,7 +1,7 @@
 # 🛒 MERN E-Commerce Platform
 
 <p align="center">
-  <img src="./project-preview.png" width="100%" alt="MERN E-Commerce Preview">
+  <img src="./Screenshot_2026-12-03_18_28_47.png" width="100%" alt="MERN E-Commerce Preview">
 </p>
 🛒 MERN E-Commerce Platform
 
